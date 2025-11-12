@@ -1,0 +1,123 @@
+/* ===== Global Styles ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background: #111;
+  color: #ff0000;
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 3px solid #ff0000;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+  background: #000;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff0000;
+  text-shadow: 0 0 10px #ff0000;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #ff0000;
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* ===== Featured Games ===== */
+#featured div {
+  background: #111;
+  border: 2px solid #ff0000;
+  margin: 15px auto;
+  padding: 15px;
+  width: 70%;
+  border-radius: 10px;
+}
+
+#featured a {
+  color: #fff;
+  background: #ff0000;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#featured a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ===== Gallery Section ===== */
+.gallery-images img {
+  width: 250px;
+  height: 150px;
+  margin: 10px;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+}
+.gallery-images img :hover {
+  transform: scale(1.03);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.3);
+}
+
+.gallery-video video {
+  width: 40%;
+  border: 3px solid #ff0000;
+  border-radius: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #111;
+  border-top: 3px solid #ff0000;
+  text-align: center;
+  padding: 15px 0;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ===== About Owner ===== */
+#owner img {
+  border: 3px solid #ff0000;
+  border-radius: 10px;
+  margin-top: 10px;
+}
